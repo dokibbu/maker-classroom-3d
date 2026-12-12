@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.vercel/
+.wrangler/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment & logs
+.env
+.env.*
+*.log
